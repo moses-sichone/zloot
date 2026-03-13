@@ -3,11 +3,11 @@ export default function AboutPage() {
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-16">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-4xl font-bold mb-8">About GameCardsPro</h1>
+          <h1 className="text-4xl font-bold mb-8">About ZLoot</h1>
           
           <div className="prose prose-invert max-w-none space-y-6">
             <p className="text-lg text-muted-foreground">
-              GameCardsPro is your trusted digital marketplace for gaming gift cards, digital codes, 
+              ZLoot is your trusted digital marketplace for gaming gift cards, digital codes, 
               and gaming subscriptions. We&apos;re committed to providing the best prices, instant delivery, 
               and exceptional customer service to gamers worldwide.
             </p>

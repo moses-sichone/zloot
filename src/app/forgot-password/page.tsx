@@ -93,7 +93,7 @@ export default function ForgotPasswordPage() {
         <CardHeader className="text-center">
           <Link href="/" className="flex items-center justify-center gap-2 font-bold text-xl mb-4">
             <Gamepad2 className="h-8 w-8 text-emerald-500" />
-            <span>GameCards<span className="text-emerald-500">Pro</span></span>
+            <span>Z<span className="text-emerald-500">Loot</span></span>
           </Link>
           <CardTitle className="text-2xl">Forgot password?</CardTitle>
           <CardDescription>

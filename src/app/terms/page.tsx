@@ -19,7 +19,7 @@ export default function TermsPage() {
 
             <h2 className="text-2xl font-bold text-foreground mt-8 mb-4">2. Description of Service</h2>
             <p>
-              GameCardsPro is a digital marketplace that provides gift cards, digital codes, and gaming 
+              ZLoot is a digital marketplace that provides gift cards, digital codes, and gaming 
               subscriptions. We act as an authorized reseller of digital products from various publishers 
               and platforms including but not limited to Sony, Microsoft, Valve, Nintendo, Google, and Apple.
             </p>

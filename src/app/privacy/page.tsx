@@ -12,7 +12,7 @@ export default function PrivacyPage() {
 
             <h2 className="text-2xl font-bold text-foreground mt-8 mb-4">1. Introduction</h2>
             <p>
-              GameCardsPro (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy. 
+              ZLoot (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy. 
               This Privacy Policy explains how we collect, use, disclose, and safeguard your information 
               when you visit our website or use our services.
             </p>

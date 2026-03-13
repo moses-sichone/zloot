@@ -73,7 +73,7 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 font-bold text-xl">
             <Gamepad2 className="h-8 w-8 text-emerald-500" />
-            <span className="hidden sm:inline">GameCards<span className="text-emerald-500">Pro</span></span>
+            <span className="hidden sm:inline">Z<span className="text-emerald-500">Loot</span></span>
           </Link>
 
           {/* Desktop Navigation */}

@@ -14,23 +14,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GameCardsPro - Digital Gift Cards & Gaming Store",
+  title: "ZLoot - Digital Gift Cards & Gaming Store",
   description: "Your trusted digital marketplace for gaming gift cards, Steam wallet codes, PlayStation cards, Xbox gift cards, and more. Instant delivery, competitive prices, and 24/7 support.",
-  keywords: ["gift cards", "Steam", "PlayStation", "Xbox", "Nintendo", "gaming", "digital codes", "game cards"],
-  authors: [{ name: "GameCardsPro Team" }],
+  keywords: ["gift cards", "Steam", "PlayStation", "Xbox", "Nintendo", "gaming", "digital codes", "game cards", "ZLoot"],
+  authors: [{ name: "ZLoot Team" }],
   icons: {
     icon: "/logo.svg",
   },
   openGraph: {
-    title: "GameCardsPro - Digital Gift Cards & Gaming Store",
+    title: "ZLoot - Digital Gift Cards & Gaming Store",
     description: "Your trusted digital marketplace for gaming gift cards and digital products",
-    url: "https://gamecardspro.com",
-    siteName: "GameCardsPro",
+    url: "https://zloot.com",
+    siteName: "ZLoot",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "GameCardsPro - Digital Gift Cards & Gaming Store",
+    title: "ZLoot - Digital Gift Cards & Gaming Store",
     description: "Your trusted digital marketplace for gaming gift cards and digital products",
   },
 };

@@ -240,3 +240,15 @@ Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allow
  GET / 200 in 17ms (compile: 3ms, render: 14ms)
  GET /store?platform=playstation 200 in 21ms (compile: 3ms, render: 18ms)
  GET /store?platform=playstation 200 in 34ms (compile: 2ms, render: 32ms)
+✓ Compiled in 147ms
+ GET / 200 in 144ms (compile: 51ms, render: 93ms)
+ GET /store?platform=playstation 200 in 66ms (compile: 44ms, render: 22ms)
+ GET /store?platform=playstation 200 in 25ms (compile: 2ms, render: 22ms)
+ GET / 200 in 12ms (compile: 1344µs, render: 11ms)
+✓ Compiled in 129ms
+✓ Compiled in 116ms
+✓ Compiled in 112ms
+✓ Compiled in 115ms
+ GET / 200 in 251ms (compile: 54ms, render: 197ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1621259182978-fbf93132d54d?w=400&h=300&fit=crop 404
+ GET / 200 in 72ms (compile: 6ms, render: 66ms)

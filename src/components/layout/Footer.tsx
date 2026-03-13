@@ -49,7 +49,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2 font-bold text-xl mb-4">
               <Gamepad2 className="h-8 w-8 text-emerald-500" />
-              <span>GameCards<span className="text-emerald-500">Pro</span></span>
+              <span>Z<span className="text-emerald-500">Loot</span></span>
             </Link>
             <p className="text-sm text-muted-foreground mb-4">
               Your trusted digital marketplace for gaming gift cards and digital products. 
@@ -58,8 +58,8 @@ export function Footer() {
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <a href="mailto:support@gamecardspro.com" className="hover:text-emerald-500 transition-colors">
-                  support@gamecardspro.com
+                <a href="mailto:support@zloot.com" className="hover:text-emerald-500 transition-colors">
+                  support@zloot.com
                 </a>
               </div>
               <div className="flex items-center gap-2">
@@ -175,7 +175,7 @@ export function Footer() {
         {/* Copyright */}
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
           <p>
-            © {new Date().getFullYear()} GameCardsPro. All rights reserved. 
+            © {new Date().getFullYear()} ZLoot. All rights reserved. 
             Not affiliated with Sony, Microsoft, Valve, Nintendo, Google, or Apple.
           </p>
         </div>
